@@ -7,3 +7,7 @@
 * ### [1.3 Weekly nerd met Hidde de vries](https://github.com/CountNick/weekly-nerd-1920/wiki/1.3-Weekly-nerd-Funda)
 
 ## Artikelen
+
+* ### [2.1 Samenwerken aan een project](https://github.com/CountNick/weekly-nerd-1920/wiki/2.1-Samenwerken-aan-een-project)
+* ### [2.2 SPA or Hybrid](https://github.com/CountNick/weekly-nerd-1920/wiki/2.2-SPA-or-Hybrid)
+* ### [3.1]
