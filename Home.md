@@ -10,4 +10,4 @@
 
 * ### [2.1 Samenwerken aan een project](https://github.com/CountNick/weekly-nerd-1920/wiki/2.1-Samenwerken-aan-een-project)
 * ### [2.2 SPA or Hybrid](https://github.com/CountNick/weekly-nerd-1920/wiki/2.2-SPA-or-Hybrid)
-* ### [3.1 Pseudocode]()
+* ### [2.3 The importance of pseudocode]()
