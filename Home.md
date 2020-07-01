@@ -10,4 +10,4 @@
 
 * ### [2.1 Working on css in a team and a growing codebase](https://github.com/CountNick/weekly-nerd-1920/wiki/2.1-Samenwerken-aan-een-project)
 * ### [2.2 SPA and MPA hybrid using AJAX in Express](https://github.com/CountNick/weekly-nerd-1920/wiki/2.2-SPA-or-Hybrid)
-* ### [2.3 The importance of pseudocode]()
+* ### [2.3 The importance of pseudocode](https://github.com/CountNick/weekly-nerd-1920/wiki/2.3-The-importance-of-pseudocode)
